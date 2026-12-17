@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+<title id="title">Dumbbell Romanian deadlift: three movement stages</title>
+<desc id="desc">Original three-panel line illustration showing standing setup, hip hinge with neutral spine, and standing finish.</desc>
+<rect width="1200" height="520" rx="28" fill="#11171c"/>
+<g fill="#1a242b" stroke="#2c3941" stroke-width="2"><rect x="24" y="24" width="360" height="472" rx="20"/><rect x="420" y="24" width="360" height="472" rx="20"/><rect x="816" y="24" width="360" height="472" rx="20"/></g>
+<g font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#c7f36b"><text x="52" y="68">1 · SET UP</text><text x="448" y="68">2 · HINGE</text><text x="844" y="68">3 · STAND TALL</text></g>
+<g stroke="#c7f36b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M90 430H318 M486 430H714 M882 430H1110"/>
+<path d="M195 142L195 250L195 345L176 420 M195 250L218 345L235 420 M195 180L148 270L148 340 M195 180L242 270L242 340"/>
+<path d="M590 154L556 250L540 332L520 420 M556 250L630 318L654 420 M578 205L520 275L520 342 M578 205L645 256L650 328"/>
+<path d="M987 142L987 250L987 345L968 420 M987 250L1010 345L1027 420 M987 180L940 270L940 340 M987 180L1034 270L1034 340"/>
+</g>
+<g fill="#e9eef0" stroke="#e9eef0" stroke-width="4"><circle cx="195" cy="115" r="29"/><circle cx="590" cy="120" r="29"/><circle cx="987" cy="115" r="29"/></g>
+<g stroke="#e9eef0" stroke-width="12" stroke-linecap="round"><path d="M145 342L145 362 M242 342L242 362 M517 340L517 361 M650 326L650 348 M937 342L937 362 M1034 342L1034 362"/></g>
+<g fill="#8998a1"><rect x="112" y="362" width="66" height="14" rx="6"/><rect x="210" y="362" width="66" height="14" rx="6"/><rect x="484" y="361" width="66" height="14" rx="6"/><rect x="618" y="348" width="66" height="14" rx="6"/><rect x="904" y="362" width="66" height="14" rx="6"/><rect x="1002" y="362" width="66" height="14" rx="6"/></g>
+<g stroke="#c7f36b" stroke-width="5" fill="none" stroke-linecap="round"><path d="M740 170Q765 230 723 282"/><path d="M706 267L723 282L739 264"/></g>
+<g font-family="Arial,sans-serif" font-size="18" fill="#c5cdd2"><text x="52" y="468">Brace · soft knees · dumbbells close</text><text x="448" y="468">Push hips back · spine stays neutral</text><text x="844" y="468">Drive hips forward · stand tall</text></g>
+</svg>
