@@ -1,5 +1,5 @@
-const CACHE="gym-companion-demo-v2";
-const ASSETS=["./","./index.html","./styles.css","./app.js","./manifest.webmanifest","./icon.svg","./assets/romanian-deadlift-guide.svg"];
+const CACHE="gym-companion-demo-v3";
+const ASSETS=["./","./index.html","./styles.css","./app.js","./manifest.webmanifest","./icon.svg","./assets/romanian-deadlift-guide.svg","./assets/exercises/chest-press.svg","./assets/exercises/incline-db.svg","./assets/exercises/lat-pulldown.svg","./assets/exercises/cable-row.svg","./assets/exercises/lateral-raise.svg","./assets/exercises/shoulder-press.svg","./assets/exercises/leg-press.svg","./assets/exercises/leg-curl.svg","./assets/exercises/rdl.svg","./assets/exercises/goblet-squat.svg","./assets/exercises/bicep-curl.svg","./assets/exercises/triceps-pushdown.svg","./assets/exercises/plank.svg"];
 self.addEventListener("install",event=>event.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS))));
 self.addEventListener("activate",event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k!==CACHE).map(k=>caches.delete(k))))));
 self.addEventListener("fetch",event=>{if(event.request.method!=="GET")return;event.respondWith(caches.match(event.request).then(cached=>cached||fetch(event.request).then(response=>{const copy=response.clone();caches.open(CACHE).then(c=>c.put(event.request,copy));return response;}).catch(()=>caches.match("./index.html"))));});
