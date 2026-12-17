@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="t d">
+<title id="t">Cable triceps pushdown technique guide</title><desc id="d">Three-stage unbranded exercise movement illustration with posture guides.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#19231f"/><stop offset="1" stop-color="#101419"/></linearGradient><linearGradient id="person" x2="0" y2="1"><stop stop-color="#d9e0df"/><stop offset="1" stop-color="#85918e"/></linearGradient></defs>
+<rect width="1200" height="675" rx="28" fill="url(#bg)"/><g stroke="#344139" stroke-width="2"><path d="M400 36V638M800 36V638"/></g>
+<g fill="#b9ee6c" font-family="Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="3"><text x="55" y="65">START</text><text x="455" y="65">MOVEMENT</text><text x="855" y="65">FINISH</text></g>
+<g stroke="#607069" stroke-width="3"><path d="M45 575H355M445 575H755M845 575H1155"/></g>
+<g fill="none" stroke="#b9ee6c" stroke-width="5" stroke-linecap="round" stroke-dasharray="10 13"><path d="M205 120V555"/><path d="M605 120V555"/><path d="M1005 120V555"/></g>
+<g stroke="url(#person)" stroke-width="27" stroke-linecap="round" fill="none">
+<path d="M205 215L205 355L205 465L175 555M205 465L235 555M205 260L145 340L135 430M205 260L265 340L275 430"/>
+<path d="M605 215L605 355L605 465L575 555M605 465L635 555M605 260L545 340L535 430M605 260L665 340L675 430"/>
+<path d="M1005 215L1005 355L1005 465L975 555M1005 465L1035 555M1005 260L945 340L935 430M1005 260L1065 340L1075 430"/>
+</g>
+<g fill="#d9e0df"><circle cx="205" cy="165" r="35"/><circle cx="605" cy="165" r="35"/><circle cx="1005" cy="165" r="35"/></g>
+<g stroke="#b9ee6c" stroke-width="9" stroke-linecap="round" fill="none"><path d="M115 435H295M515 435H695M915 435H1095"/></g>
+<g fill="#b9ee6c"><path d="M370 320l25 0-12 22zM770 320l25 0-12 22z"/></g>
+<g fill="#e8eeee" font-family="Arial,sans-serif" text-anchor="middle"><text x="600" y="625" font-size="27" font-weight="700">Cable triceps pushdown</text><text x="600" y="655" font-size="17" fill="#aab6b1">Extend the elbows while keeping them close</text></g>
+<g fill="none" stroke="#b9ee6c" stroke-width="5" opacity=".9"><path d="M120 300Q200 240 280 300"/><path d="M520 300Q600 240 680 300"/><path d="M920 300Q1000 240 1080 300"/></g>
+</svg>
