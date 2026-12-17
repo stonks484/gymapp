@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0d10">
+  <meta name="description" content="A beginner-friendly workout and fitness companion.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <title>Gym Companion — Fitness, made simpler</title>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand"><div class="brand-mark">G</div><div><b>GYM COMPANION</b><small>YOUR TRAINING PARTNER</small></div></div>
+      <nav id="nav">
+        <button class="nav-item active" data-page="dashboard"><span>◈</span> Overview</button>
+        <button class="nav-item" data-page="workouts"><span>▦</span> My workouts</button>
+        <button class="nav-item" data-page="library"><span>⌕</span> Exercise library</button>
+        <button class="nav-item" data-page="progress"><span>↗</span> Progress</button>
+        <button class="nav-item" data-page="nutrition"><span>◉</span> Nutrition <em>PRO</em></button>
+        <button class="nav-item" data-page="membership"><span>✦</span> Membership</button>
+      </nav>
+      <div class="sidebar-bottom"><div class="avatar">GC</div><div><b>Guest athlete</b><small>Local demo profile</small></div></div>
+    </aside>
+    <main class="main">
+      <header class="topbar">
+        <button id="menuToggle" class="icon-btn mobile-only" aria-label="Open menu">☰</button>
+        <div><div class="eyebrow" id="todayLabel">YOUR FITNESS SPACE</div><h1 id="pageTitle">Overview</h1></div>
+        <div class="top-actions"><span class="status-dot"></span><span class="muted small">Demo mode</span><button class="icon-btn" id="installBtn" hidden>↓ Install</button></div>
+      </header>
+      <section id="dashboard" class="page active">
+        <div class="welcome panel"><div><div class="eyebrow">SMALL STEPS. BIG PROGRESS.</div><h2>Build your routine.<br><span>Become stronger.</span></h2><p>Your training journey starts here. Get a plan that fits your goals, experience and schedule.</p><button class="btn primary" data-go="workouts">Set up my training <b>→</b></button></div><div class="welcome-art" aria-label="Original abstract fitness illustration"><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="orb">GC</div><div class="art-line"></div></div></div>
+        <div class="stats-grid">
+          <article class="stat-card"><span class="stat-icon">▦</span><small>WORKOUTS LOGGED</small><strong id="statWorkouts">0</strong><span class="muted">Keep showing up</span></article>
+          <article class="stat-card"><span class="stat-icon">↗</span><small>SETS COMPLETED</small><strong id="statSets">0</strong><span class="muted">Every rep counts</span></article>
+          <article class="stat-card"><span class="stat-icon">⚖</span><small>BODY WEIGHT</small><strong id="statWeight">—</strong><span class="muted">Add a weigh-in in Progress</span></article>
+          <article class="stat-card"><span class="stat-icon">✦</span><small>ACTIVE PLAN</small><strong id="statPlan" class="stat-plan">Not set</strong><span class="muted">Personalised to you</span></article>
+        </div>
+        <div class="section-heading"><div><div class="eyebrow">YOUR NEXT STEP</div><h2>Today’s training</h2></div><button class="text-btn" data-go="workouts">View programme →</button></div>
+        <div id="todayWorkout" class="panel empty-state"><div class="empty-icon">＋</div><h3>Your first workout is waiting</h3><p>Answer a few quick questions and we’ll create a beginner-friendly plan.</p><button class="btn primary" data-go="workouts">Create my plan</button></div>
+        <p class="disclaimer">Training suggestions are general educational information, not medical advice. Stop if you experience pain, dizziness or unusual symptoms.</p>
+      </section>
+      <section id="workouts" class="page">
+        <div class="section-heading"><div><div class="eyebrow">MADE AROUND YOU</div><h2>Your training plan</h2><p class="muted">Create a starter programme or build your own sessions.</p></div><button class="btn primary" id="openBuilder">＋ Custom workout</button></div>
+        <div class="panel" id="planSetup"><div class="panel-title"><div><div class="eyebrow">LET’S GET STARTED</div><h3>Build your workout plan</h3><p class="muted">Tell us a little about your goals. You can change your answers later.</p></div><span class="pill">2–3 MIN</span></div>
+          <form id="goalForm" class="form-grid">
+            <label>Primary goal<select id="goal"><option value="muscle">Build muscle</option><option value="strength">Build strength</option><option value="fatloss">Lose body fat</option><option value="general">Improve general fitness</option></select></label>
+            <label>Experience<select id="experience"><option value="beginner">Complete beginner</option><option value="some">Some experience (under 1 year)</option></select></label>
+            <label>Training days per week<select id="days"><option value="2">2 days</option><option value="3" selected>3 days</option><option value="4">4 days</option><option value="5">5 days</option></select></label>
+            <label>Session length<select id="duration"><option value="30">Around 30 minutes</option><option value="45" selected>Around 45 minutes</option><option value="60">Around 60 minutes</option><option value="75">Around 75 minutes</option></select></label>
+            <label>Training location<select id="location"><option value="gym">Commercial gym</option><option value="home">Home / limited equipment</option></select></label>
+            <label>Exercises to avoid (optional)<input id="avoid" placeholder="e.g. barbell squat, running"></label>
+            <div class="form-actions"><button class="btn primary" type="submit">Generate my plan →</button><span class="muted tiny">A sensible starting point, not a medical prescription.</span></div>
+          </form>
+        </div>
+        <div id="generatedPlan"></div><div class="section-heading top-gap"><div><div class="eyebrow">YOUR OWN ROUTINE</div><h2>Custom workouts</h2></div></div><div id="customList" class="custom-list"></div>
+      </section>
+      <section id="library" class="page"><div class="section-heading"><div><div class="eyebrow">LEARN THE MOVEMENTS</div><h2>Exercise library</h2><p class="muted">Beginner-friendly instructions and original movement diagrams.</p></div></div><div class="toolbar"><input id="exerciseSearch" placeholder="Search exercises or muscles…"><select id="muscleFilter"><option value="all">All muscle groups</option><option>Chest</option><option>Back</option><option>Shoulders</option><option>Legs</option><option>Arms</option><option>Core</option></select></div><div id="exerciseGrid" class="exercise-grid"></div></section>
+      <section id="progress" class="page"><div class="section-heading"><div><div class="eyebrow">YOUR JOURNEY, VISUALISED</div><h2>Progress</h2><p class="muted">Track consistency and your strength over time.</p></div></div><div class="stats-grid"><article class="stat-card"><small>WORKOUTS</small><strong id="progressWorkouts">0</strong><span class="muted">Sessions saved</span></article><article class="stat-card"><small>TOTAL SETS</small><strong id="progressSets">0</strong><span class="muted">Sets logged</span></article><article class="stat-card"><small>TOTAL VOLUME</small><strong id="progressVolume">0 kg</strong><span class="muted">Weight × reps</span></article></div>
+        <div class="panel top-gap"><div class="panel-title"><div><h3>Body weight check-ins</h3><p class="muted">Optional. Use consistent conditions when weighing in.</p></div></div><form id="weightForm" class="inline-form"><input type="date" id="weightDate" required><input type="number" id="weightValue" min="1" max="500" step=".1" placeholder="Weight (kg)" required><button class="btn primary">Add check-in</button></form><div id="weightHistory" class="history-list"></div></div><div class="panel top-gap"><h3>Workout history</h3><div id="workoutHistory" class="history-list"><p class="muted">Your completed sessions will appear here.</p></div></div>
+      </section>
+      <section id="nutrition" class="page"><div class="section-heading"><div><div class="eyebrow">FUEL YOUR TRAINING</div><h2>Nutrition tracker</h2><p class="muted">A simple manual macro diary in this demo.</p></div><span class="pill pro-pill">PRO PREVIEW</span></div>
+        <div class="panel"><div class="panel-title"><div><h3>Daily targets</h3><p class="muted">Illustrative estimates only. Not a clinical nutrition plan.</p></div></div><form id="macroForm" class="form-grid compact"><label>Daily calories<input type="number" id="targetCalories" min="0" value="2200"></label><label>Protein (g)<input type="number" id="targetProtein" min="0" value="140"></label><label>Carbs (g)<input type="number" id="targetCarbs" min="0" value="250"></label><label>Fat (g)<input type="number" id="targetFat" min="0" value="70"></label><div class="form-actions"><button class="btn primary">Save targets</button></div></form></div>
+        <div class="nutrition-layout top-gap"><div class="panel"><h3>Today’s intake</h3><div id="macroSummary" class="macro-summary"></div></div><div class="panel"><h3>Log a food</h3><form id="foodForm" class="form-grid compact"><label>Food / meal<input id="foodName" required placeholder="e.g. Greek yoghurt"></label><label>Serving description<input id="foodServing" placeholder="e.g. 150g"></label><label>Calories<input id="foodCalories" type="number" min="0" required></label><label>Protein (g)<input id="foodProtein" type="number" min="0" step=".1" value="0"></label><label>Carbs (g)<input id="foodCarbs" type="number" min="0" step=".1" value="0"></label><label>Fat (g)<input id="foodFat" type="number" min="0" step=".1" value="0"></label><div class="form-actions"><button class="btn primary">Add food</button></div></form></div></div><div class="panel top-gap"><h3>Food diary</h3><div id="foodHistory" class="history-list"></div><p class="tiny muted">Food values are entered by you; no branded food database or barcode lookup is connected in this prototype. Micronutrients are not yet calculated.</p></div>
+      </section>
+      <section id="membership" class="page"><div class="section-heading"><div><div class="eyebrow">CHOOSE YOUR EXPERIENCE</div><h2>Membership</h2><p class="muted">Subscription plans are displayed for product testing. No payments are taken.</p></div></div><div class="pricing-grid"><article class="price-card"><span class="pill">BASE</span><h2>£4.99<span>/ month</span></h2><p class="muted">Build consistency and get stronger.</p><ul><li>Personalised workout plans</li><li>Exercise library and guides</li><li>Workout and set tracking</li><li>Custom workout builder</li><li>Progress history</li></ul><button class="btn secondary full" disabled>Payments not connected</button></article><article class="price-card featured"><span class="pill pro-pill">PRO</span><h2>£9.99<span>/ month</span></h2><p class="muted">Training and nutrition in one place.</p><ul><li>Everything in Base</li><li>Macro and food diary</li><li>Nutrition insights (planned)</li><li>Motivation and weekly reports (planned)</li><li>Micronutrient tracking (planned)</li></ul><button class="btn primary full" disabled>Payments not connected</button></article></div><p class="disclaimer">Prices are draft examples and may need VAT-inclusive display, consumer-law review and clear renewal/cancellation terms before launch.</p></section>
+      <footer>GYM COMPANION <span>·</span> TRAIN SMARTER, ONE SESSION AT A TIME <span>·</span> DEMO BUILD</footer>
+    </main>
+  </div>
+  <div id="modal" class="modal" hidden><div class="modal-card"><button class="modal-close" id="closeModal" aria-label="Close">×</button><div id="modalContent"></div></div></div><div id="toast" class="toast" role="status" aria-live="polite"></div><script src="app.js"></script>
+</body>
+</html>
