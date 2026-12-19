@@ -1,7 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" role="img" aria-labelledby="title desc">
-<title id="title">Forearm plank technique illustration</title><desc id="desc">Original, unbranded two-stage exercise guide with highlighted working muscles.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" role="img" aria-labelledby="t d">
+<title id="t">Forearm plank technique</title><desc id="d">Original side-view illustration of a forearm plank, showing a straight shoulder-to-heel body line and braced trunk.</desc>
 <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101922"/><stop offset="1" stop-color="#263643"/></linearGradient></defs><rect width="1200" height="650" rx="28" fill="url(#bg)"/>
 <text x="58" y="62" fill="#f2f5f7" font-family="Arial,sans-serif" font-size="31" font-weight="700">FOREARM PLANK</text><text x="58" y="98" fill="#b9ee6c" font-family="Arial,sans-serif" font-size="17" letter-spacing="2">CORE · GLUTES · SHOULDERS</text>
-<path d="M600 130V530" stroke="#566674" stroke-width="2" stroke-dasharray="8 12"/><text x="285" y="150" text-anchor="middle" fill="#b9ee6c" font-family="Arial,sans-serif" font-size="20" font-weight="700">START POSITION</text><text x="885" y="150" text-anchor="middle" fill="#b9ee6c" font-family="Arial,sans-serif" font-size="20" font-weight="700">FINISH POSITION</text>
-<g transform="translate(0 0)"><path d="M270 245Q300 225 330 245L350 345L250 345Z" fill="#cbd5dc" stroke="#8796a3" stroke-width="4"/><circle cx="300" cy="195" r="29" fill="#e3e9ed" stroke="#8796a3" stroke-width="4"/><path d="M270 260Q300 295 330 260" stroke="#2998ee" stroke-width="13" fill="none"/><path d="M190 275L260 335L350 345L440 355" stroke="#dce3e8" stroke-width="28" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M250 345L230 440L210 485M350 345L370 440L390 485" stroke="#dce3e8" stroke-width="36" fill="none" stroke-linecap="round"/><path d="M200 485H230M370 485H410" stroke="#b9ee6c" stroke-width="13" stroke-linecap="round"/><rect x="80" y="475" width="440" height="16" rx="8" fill="#b9ee6c"/></g><g transform="translate(600 0)"><path d="M270 245Q300 225 330 245L350 345L250 345Z" fill="#cbd5dc" stroke="#8796a3" stroke-width="4"/><circle cx="300" cy="195" r="29" fill="#e3e9ed" stroke="#8796a3" stroke-width="4"/><path d="M270 260Q300 295 330 260" stroke="#2998ee" stroke-width="13" fill="none"/><path d="M190 275L260 335L350 345L440 355" stroke="#dce3e8" stroke-width="28" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M250 345L230 440L210 485M350 345L370 440L390 485" stroke="#dce3e8" stroke-width="36" fill="none" stroke-linecap="round"/><path d="M200 485H230M370 485H410" stroke="#b9ee6c" stroke-width="13" stroke-linecap="round"/><rect x="80" y="475" width="440" height="16" rx="8" fill="#b9ee6c"/></g>
-<path d="M545 330H655M635 310L655 330L635 350" stroke="#b9ee6c" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="55" y="545" width="1090" height="65" rx="13" fill="#334552"/><text x="600" y="585" text-anchor="middle" fill="#f2f5f7" font-family="Arial,sans-serif" font-size="20">Brace your abdomen; keep shoulders, hips and heels in one line.</text><text x="1140" y="632" text-anchor="end" fill="#9aa8b3" font-family="Arial,sans-serif" font-size="12">ORIGINAL ILLUSTRATION · UNBRANDED</text></svg>
+<path d="M600 140V525" stroke="#566674" stroke-width="2" stroke-dasharray="8 12"/>
+<text x="300" y="155" text-anchor="middle" fill="#b9ee6c" font-family="Arial,sans-serif" font-size="20" font-weight="700">SIDE VIEW</text><text x="900" y="155" text-anchor="middle" fill="#b9ee6c" font-family="Arial,sans-serif" font-size="20" font-weight="700">BODY ALIGNMENT</text>
+<g transform="translate(0 0)">
+<rect x="80" y="500" width="440" height="16" rx="8" fill="#b9ee6c"/>
+<circle cx="165" cy="290" r="32" fill="#e3e9ed" stroke="#8796a3" stroke-width="4"/>
+<path d="M190 300L275 325L370 338L455 355" stroke="#dce3e8" stroke-width="55" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M250 315L310 410L355 410M265 325L215 420L260 420" stroke="#dce3e8" stroke-width="26" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M370 338L425 410L475 480M370 338L445 400L495 480" stroke="#dce3e8" stroke-width="28" fill="none" stroke-linecap="round"/>
+<path d="M265 315L350 338" stroke="#2998ee" stroke-width="24" fill="none" stroke-linecap="round"/>
+<path d="M130 500H520" stroke="#b9ee6c" stroke-width="5" stroke-dasharray="10 10"/>
+<path d="M165 245L455 315" stroke="#b9ee6c" stroke-width="4" stroke-dasharray="9 8"/>
+</g>
+<g transform="translate(600 0)">
+<rect x="80" y="500" width="440" height="16" rx="8" fill="#b9ee6c"/>
+<circle cx="165" cy="290" r="32" fill="#e3e9ed" stroke="#8796a3" stroke-width="4"/>
+<path d="M190 300L275 325L370 338L455 355" stroke="#dce3e8" stroke-width="55" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M250 315L310 410L355 410M265 325L215 420L260 420" stroke="#dce3e8" stroke-width="26" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M370 338L425 410L475 480M370 338L445 400L495 480" stroke="#dce3e8" stroke-width="28" fill="none" stroke-linecap="round"/>
+<path d="M265 315L350 338" stroke="#2998ee" stroke-width="24" fill="none" stroke-linecap="round"/>
+<path d="M165 245L455 315" stroke="#b9ee6c" stroke-width="4" stroke-dasharray="9 8"/>
+<text x="300" y="455" text-anchor="middle" fill="#b9ee6c" font-family="Arial,sans-serif" font-size="18">HEAD · HIPS · HEELS ALIGNED</text>
+</g>
+<path d="M545 330H655M635 310L655 330L635 350" stroke="#b9ee6c" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="55" y="545" width="1090" height="65" rx="13" fill="#334552"/><text x="600" y="585" text-anchor="middle" fill="#f2f5f7" font-family="Arial,sans-serif" font-size="20">Brace your abdomen; keep shoulders, hips and heels in one line.</text>
+<text x="1140" y="632" text-anchor="end" fill="#9aa8b3" font-family="Arial,sans-serif" font-size="12">ORIGINAL ILLUSTRATION · UNBRANDED</text></svg>
