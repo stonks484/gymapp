@@ -1,18 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="t d">
-<title id="t">Incline dumbbell press technique guide</title><desc id="d">Three-stage unbranded exercise movement illustration with posture guides.</desc>
-<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#19231f"/><stop offset="1" stop-color="#101419"/></linearGradient><linearGradient id="person" x2="0" y2="1"><stop stop-color="#d9e0df"/><stop offset="1" stop-color="#85918e"/></linearGradient></defs>
-<rect width="1200" height="675" rx="28" fill="url(#bg)"/><g stroke="#344139" stroke-width="2"><path d="M400 36V638M800 36V638"/></g>
-<g fill="#b9ee6c" font-family="Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="3"><text x="55" y="65">START</text><text x="455" y="65">MOVEMENT</text><text x="855" y="65">FINISH</text></g>
-<g stroke="#607069" stroke-width="3"><path d="M45 575H355M445 575H755M845 575H1155"/></g>
-<g fill="none" stroke="#b9ee6c" stroke-width="5" stroke-linecap="round" stroke-dasharray="10 13"><path d="M205 120V555"/><path d="M605 120V555"/><path d="M1005 120V555"/></g>
-<g stroke="url(#person)" stroke-width="27" stroke-linecap="round" fill="none">
-<path d="M205 215L205 355L205 465L175 555M205 465L235 555M205 260L145 340L135 430M205 260L265 340L275 430"/>
-<path d="M605 215L605 355L605 465L575 555M605 465L635 555M605 260L545 340L535 430M605 260L665 340L675 430"/>
-<path d="M1005 215L1005 355L1005 465L975 555M1005 465L1035 555M1005 260L945 340L935 430M1005 260L1065 340L1075 430"/>
-</g>
-<g fill="#d9e0df"><circle cx="205" cy="165" r="35"/><circle cx="605" cy="165" r="35"/><circle cx="1005" cy="165" r="35"/></g>
-<g stroke="#b9ee6c" stroke-width="9" stroke-linecap="round" fill="none"><path d="M115 435H295M515 435H695M915 435H1095"/></g>
-<g fill="#b9ee6c"><path d="M370 320l25 0-12 22zM770 320l25 0-12 22z"/></g>
-<g fill="#e8eeee" font-family="Arial,sans-serif" text-anchor="middle"><text x="600" y="625" font-size="27" font-weight="700">Incline dumbbell press</text><text x="600" y="655" font-size="17" fill="#aab6b1">Press upward along a slight arc</text></g>
-<g fill="none" stroke="#b9ee6c" stroke-width="5" opacity=".9"><path d="M120 300Q200 240 280 300"/><path d="M520 300Q600 240 680 300"/><path d="M920 300Q1000 240 1080 300"/></g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" role="img" aria-labelledby="title desc">
+<title id="title">Incline dumbbell press technique illustration</title><desc id="desc">Original two-position unbranded guide for Incline dumbbell press; the blue areas indicate main working muscle groups.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101922"/><stop offset="1" stop-color="#263643"/></linearGradient></defs>
+<rect width="1200" height="650" rx="28" fill="url(#bg)"/>
+<text x="58" y="62" fill="#f2f5f7" font-family="Arial,sans-serif" font-size="31" font-weight="700">INCLINE DUMBBELL PRESS</text>
+<text x="58" y="98" fill="#b9ee6c" font-family="Arial,sans-serif" font-size="17" letter-spacing="2">UPPER CHEST · TRICEPS</text>
+<path d="M600 130V530" stroke="#566674" stroke-width="2" stroke-dasharray="8 12"/>
+<text x="285" y="150" text-anchor="middle" fill="#b9ee6c" font-family="Arial,sans-serif" font-size="20" font-weight="700">START POSITION</text>
+<text x="885" y="150" text-anchor="middle" fill="#b9ee6c" font-family="Arial,sans-serif" font-size="20" font-weight="700">FINISH POSITION</text>
+<g><path d="M150 445L380 335L410 385L185 495Z" fill="#4b5d6b" stroke="#81909b" stroke-width="7"/><g fill="#202b35" stroke="#b9ee6c" stroke-width="5"><rect x="210" y="160" width="38" height="58" rx="9"/><rect x="320" y="160" width="38" height="58" rx="9"/></g><g stroke-linecap="round" stroke-linejoin="round"><path d="M353 330 L308 420 L273 485 M377 330 L352 420 L317 485" fill="none" stroke="#8796a3" stroke-width="37"/><path d="M353 330 L308 420 L273 485 M377 330 L352 420 L317 485" fill="none" stroke="#dce3e8" stroke-width="23"/><path d="M240 270 L222 270 L172 280 M290 270 L278 270 L228 280" fill="none" stroke="#8796a3" stroke-width="29"/><path d="M240 270 L222 270 L172 280 M290 270 L278 270 L228 280" fill="none" stroke="#dce3e8" stroke-width="17"/><path d="M231 265 Q265 250 299 265 L389 330 Q365 350 341 330 Z" fill="#cbd5dc" stroke="#8796a3" stroke-width="4"/><path d="M242 282 Q265 303 288 282" stroke="#2998ee" stroke-width="12" fill="none"/><path d="M346 328 Q365 344 384 328" stroke="#2998ee" stroke-width="10" fill="none"/><circle cx="265" cy="226" r="28" fill="#e3e9ed" stroke="#8796a3" stroke-width="4"/><circle cx="222" cy="270" r="8" fill="#2998ee"/><circle cx="278" cy="270" r="8" fill="#2998ee"/></g></g><g><path d="M750 445L980 335L1010 385L785 495Z" fill="#4b5d6b" stroke="#81909b" stroke-width="7"/><g fill="#202b35" stroke="#b9ee6c" stroke-width="5"><rect x="810" y="160" width="38" height="58" rx="9"/><rect x="920" y="160" width="38" height="58" rx="9"/></g><g stroke-linecap="round" stroke-linejoin="round"><path d="M953 330 L908 420 L873 485 M977 330 L952 420 L917 485" fill="none" stroke="#8796a3" stroke-width="37"/><path d="M953 330 L908 420 L873 485 M977 330 L952 420 L917 485" fill="none" stroke="#dce3e8" stroke-width="23"/><path d="M840 270 L927 190 L987 180 M890 270 L983 190 L1043 180" fill="none" stroke="#8796a3" stroke-width="29"/><path d="M840 270 L927 190 L987 180 M890 270 L983 190 L1043 180" fill="none" stroke="#dce3e8" stroke-width="17"/><path d="M831 265 Q865 250 899 265 L989 330 Q965 350 941 330 Z" fill="#cbd5dc" stroke="#8796a3" stroke-width="4"/><path d="M842 282 Q865 303 888 282" stroke="#2998ee" stroke-width="12" fill="none"/><path d="M946 328 Q965 344 984 328" stroke="#2998ee" stroke-width="10" fill="none"/><circle cx="865" cy="226" r="28" fill="#e3e9ed" stroke="#8796a3" stroke-width="4"/><circle cx="927" cy="190" r="8" fill="#2998ee"/><circle cx="983" cy="190" r="8" fill="#2998ee"/></g></g>
+<path d="M545 330H655M635 310L655 330L635 350" stroke="#b9ee6c" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="55" y="545" width="1090" height="65" rx="13" fill="#334552"/>
+<text x="600" y="585" text-anchor="middle" fill="#f2f5f7" font-family="Arial,sans-serif" font-size="20">Lower dumbbells beside upper chest, then press up on a shallow incline.</text>
+<text x="1140" y="632" text-anchor="end" fill="#9aa8b3" font-family="Arial,sans-serif" font-size="12">ORIGINAL ILLUSTRATION · UNBRANDED</text></svg>
