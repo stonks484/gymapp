@@ -22,3 +22,6 @@
 .micro-row{display:flex;justify-content:space-between;gap:8px;background:#1a2229;padding:9px;border-radius:8px;font-size:10px}
 .micro-row b{white-space:nowrap;color:var(--accent)}
 @media(max-width:720px){.food-search-form{grid-template-columns:1fr}.micro-summary{grid-template-columns:1fr}}
+
+.exercise-card-image{display:block;width:100%;aspect-ratio:16/9;height:auto;object-fit:contain;background:#101922;border-radius:16px 16px 0 0}
+.exercise-demo{display:block;width:100%;height:auto;max-height:440px;object-fit:contain;background:#101922;border:1px solid var(--line);border-radius:14px;margin:16px 0}
