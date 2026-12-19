@@ -1,18 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="t d">
-<title id="t">Seated leg curl technique guide</title><desc id="d">Three-stage unbranded exercise movement illustration with posture guides.</desc>
-<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#19231f"/><stop offset="1" stop-color="#101419"/></linearGradient><linearGradient id="person" x2="0" y2="1"><stop stop-color="#d9e0df"/><stop offset="1" stop-color="#85918e"/></linearGradient></defs>
-<rect width="1200" height="675" rx="28" fill="url(#bg)"/><g stroke="#344139" stroke-width="2"><path d="M400 36V638M800 36V638"/></g>
-<g fill="#b9ee6c" font-family="Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="3"><text x="55" y="65">START</text><text x="455" y="65">MOVEMENT</text><text x="855" y="65">FINISH</text></g>
-<g stroke="#607069" stroke-width="3"><path d="M45 575H355M445 575H755M845 575H1155"/></g>
-<g fill="none" stroke="#b9ee6c" stroke-width="5" stroke-linecap="round" stroke-dasharray="10 13"><path d="M205 120V555"/><path d="M605 120V555"/><path d="M1005 120V555"/></g>
-<g stroke="url(#person)" stroke-width="27" stroke-linecap="round" fill="none">
-<path d="M205 215L205 355L205 465L175 555M205 465L235 555M205 260L145 340L135 430M205 260L265 340L275 430"/>
-<path d="M605 215L605 355L605 465L575 555M605 465L635 555M605 260L545 340L535 430M605 260L665 340L675 430"/>
-<path d="M1005 215L1005 355L1005 465L975 555M1005 465L1035 555M1005 260L945 340L935 430M1005 260L1065 340L1075 430"/>
-</g>
-<g fill="#d9e0df"><circle cx="205" cy="165" r="35"/><circle cx="605" cy="165" r="35"/><circle cx="1005" cy="165" r="35"/></g>
-<g stroke="#b9ee6c" stroke-width="9" stroke-linecap="round" fill="none"><path d="M115 435H295M515 435H695M915 435H1095"/></g>
-<g fill="#b9ee6c"><path d="M370 320l25 0-12 22zM770 320l25 0-12 22z"/></g>
-<g fill="#e8eeee" font-family="Arial,sans-serif" text-anchor="middle"><text x="600" y="625" font-size="27" font-weight="700">Seated leg curl</text><text x="600" y="655" font-size="17" fill="#aab6b1">Curl heels toward the seat</text></g>
-<g fill="none" stroke="#b9ee6c" stroke-width="5" opacity=".9"><path d="M120 300Q200 240 280 300"/><path d="M520 300Q600 240 680 300"/><path d="M920 300Q1000 240 1080 300"/></g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" role="img" aria-labelledby="title desc">
+<title id="title">Seated leg curl technique illustration</title><desc id="desc">Original two-position unbranded guide for Seated leg curl; the blue areas indicate main working muscle groups.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101922"/><stop offset="1" stop-color="#263643"/></linearGradient></defs>
+<rect width="1200" height="650" rx="28" fill="url(#bg)"/>
+<text x="58" y="62" fill="#f2f5f7" font-family="Arial,sans-serif" font-size="31" font-weight="700">SEATED LEG CURL</text>
+<text x="58" y="98" fill="#b9ee6c" font-family="Arial,sans-serif" font-size="17" letter-spacing="2">HAMSTRINGS</text>
+<path d="M600 130V530" stroke="#566674" stroke-width="2" stroke-dasharray="8 12"/>
+<text x="285" y="150" text-anchor="middle" fill="#b9ee6c" font-family="Arial,sans-serif" font-size="20" font-weight="700">START POSITION</text>
+<text x="885" y="150" text-anchor="middle" fill="#b9ee6c" font-family="Arial,sans-serif" font-size="20" font-weight="700">FINISH POSITION</text>
+<g><path d="M150 445L380 335L410 385L185 495Z" fill="#4b5d6b" stroke="#81909b" stroke-width="7"/><g fill="#202b35" stroke="#b9ee6c" stroke-width="5"><rect x="210" y="160" width="38" height="58" rx="9"/><rect x="320" y="160" width="38" height="58" rx="9"/></g><g stroke-linecap="round" stroke-linejoin="round"><path d="M283 330 L233 405 L208 485 M307 330 L277 405 L252 485" fill="none" stroke="#8796a3" stroke-width="37"/><path d="M283 330 L233 405 L208 485 M307 330 L277 405 L252 485" fill="none" stroke="#dce3e8" stroke-width="23"/><path d="M260 195 L202 225 L167 270 M310 195 L258 225 L223 270" fill="none" stroke="#8796a3" stroke-width="29"/><path d="M260 195 L202 225 L167 270 M310 195 L258 225 L223 270" fill="none" stroke="#dce3e8" stroke-width="17"/><path d="M251 190 Q285 175 319 190 L319 330 Q295 350 271 330 Z" fill="#cbd5dc" stroke="#8796a3" stroke-width="4"/><path d="M262 207 Q285 228 308 207" stroke="#2998ee" stroke-width="12" fill="none"/><path d="M276 328 Q295 344 314 328" stroke="#2998ee" stroke-width="10" fill="none"/><circle cx="285" cy="151" r="28" fill="#e3e9ed" stroke="#8796a3" stroke-width="4"/><circle cx="202" cy="225" r="8" fill="#2998ee"/><circle cx="258" cy="225" r="8" fill="#2998ee"/></g></g><g><path d="M750 445L980 335L1010 385L785 495Z" fill="#4b5d6b" stroke="#81909b" stroke-width="7"/><g fill="#202b35" stroke="#b9ee6c" stroke-width="5"><rect x="810" y="160" width="38" height="58" rx="9"/><rect x="920" y="160" width="38" height="58" rx="9"/></g><g stroke-linecap="round" stroke-linejoin="round"><path d="M883 330 L833 405 L918 390 M907 330 L877 405 L962 390" fill="none" stroke="#8796a3" stroke-width="37"/><path d="M883 330 L833 405 L918 390 M907 330 L877 405 L962 390" fill="none" stroke="#dce3e8" stroke-width="23"/><path d="M860 195 L802 225 L767 270 M910 195 L858 225 L823 270" fill="none" stroke="#8796a3" stroke-width="29"/><path d="M860 195 L802 225 L767 270 M910 195 L858 225 L823 270" fill="none" stroke="#dce3e8" stroke-width="17"/><path d="M851 190 Q885 175 919 190 L919 330 Q895 350 871 330 Z" fill="#cbd5dc" stroke="#8796a3" stroke-width="4"/><path d="M862 207 Q885 228 908 207" stroke="#2998ee" stroke-width="12" fill="none"/><path d="M876 328 Q895 344 914 328" stroke="#2998ee" stroke-width="10" fill="none"/><circle cx="885" cy="151" r="28" fill="#e3e9ed" stroke="#8796a3" stroke-width="4"/><circle cx="802" cy="225" r="8" fill="#2998ee"/><circle cx="858" cy="225" r="8" fill="#2998ee"/></g></g>
+<path d="M545 330H655M635 310L655 330L635 350" stroke="#b9ee6c" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="55" y="545" width="1090" height="65" rx="13" fill="#334552"/>
+<text x="600" y="585" text-anchor="middle" fill="#f2f5f7" font-family="Arial,sans-serif" font-size="20">Curl the ankle pad down, then return slowly; align knees with pivot.</text>
+<text x="1140" y="632" text-anchor="end" fill="#9aa8b3" font-family="Arial,sans-serif" font-size="12">ORIGINAL ILLUSTRATION · UNBRANDED</text></svg>
