@@ -84,7 +84,7 @@ splits:{
 };
 const goalVideoLinks={
 muscle:[["Jeff Nippard: Push workout (chest, shoulders & triceps)","https://www.youtube.com/watch?v=bvwg4D9UWGI"],["Jeff Nippard: Scientific pull workout (back, biceps & rear delts)","https://www.youtube.com/watch?v=KV4D8MQrdhw"],["Jeff Nippard: Scientific leg workout","https://www.youtube.com/watch?v=jf9PBwwNAMs"]],
-strength:[["Jeff Nippard: Exercise selection for muscle and strength","https://rosetta.to/u/jeffnippard/what-are-the-best-exercises-for-muscle-and-strength-fundamentals-series-ep-4"]],
+strength:[["Jeff Nippard: Exercise selection for muscle and strength","https://www.youtube.com/watch?v=vyiQw-qiv80"]],
 fatloss:[["Jeff Nippard: Build muscle and lose fat (body recomposition)","https://www.youtube.com/watch?v=M4K0s792wAU"]],
 general:[["Jeff Nippard: Exercise selection fundamentals","https://rosetta.to/u/jeffnippard/what-are-the-best-exercises-for-muscle-and-strength-fundamentals-series-ep-4"]]
 };
