@@ -25,3 +25,6 @@
 
 .exercise-card-image{display:block;width:100%;aspect-ratio:16/9;height:auto;object-fit:contain;background:#101922;border-radius:16px 16px 0 0}
 .exercise-demo{display:block;width:100%;height:auto;max-height:440px;object-fit:contain;background:#101922;border:1px solid var(--line);border-radius:14px;margin:16px 0}
+
+/* Specific muscle targets in the exercise library */
+.muscle-targets{font-size:10px;line-height:1.55;color:var(--muted);margin:8px 0 11px}.muscle-targets b{color:var(--text);font-weight:700}.muscle-target-panel{background:var(--panel);border:1px solid var(--line);border-radius:11px;padding:12px 14px;margin:12px 0}.muscle-target-panel h3{margin:0 0 7px}.muscle-target-panel p{font-size:12px;line-height:1.5;margin:4px 0;color:var(--muted)}.muscle-target-panel b{color:var(--text)}
